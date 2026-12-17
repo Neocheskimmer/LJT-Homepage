@@ -1,1 +1,4 @@
-placeholder
+name: &name "Test"
+desc: &description "Test"
+twit: &twitter
+url: https://example.com
